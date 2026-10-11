@@ -1,0 +1,316 @@
+
+.profile-entire-section{
+    
+    display: flex;
+}
+.profile-sidebar{
+    height: 550px;
+    width: 300px;
+    border: 1px solid rgb(175, 174, 174);
+    border-radius: 5px;
+    margin: 100px 0px 0px 10px;
+    background-color: white;
+}
+.profile-sidebar-firsthalf{
+    width: 250px;
+    margin: 15px 25px 15px 25px;
+    height: 220px;
+    border-bottom: 1px solid rgb(179, 174, 174);
+    text-align: center;
+}
+.psf-image{
+    height: 150px;
+    margin: 0px;
+}
+.psf-name{
+    font-size: 18px;
+    margin:0px;
+    font-weight: bold;
+    color: green;
+}
+.psf-email{
+    font-size: 12px;
+    margin: 5px;
+    color: green;
+}
+/*side bar another half*/
+.profile-sidebar-anotherhalf{
+    height:190px;
+    width: 250px;
+    margin: 15px 25px 15px 25px;
+    
+}
+.psah-profile{
+    margin:0px 0px 5px 0px;
+    font-size: 18px;
+    height: 50px;
+    width: 100%;
+    border: 1px solid rgb(194, 193, 193);
+    border-radius: 10px 10px 0px 0px;
+    cursor: pointer;
+}
+.psah-profile.show,.psah-orders.show{
+     background-color: rgb(187, 248, 187);
+     border: 1px solid green;
+     color: rgb(93, 92, 92);
+     cursor: pointer;
+}
+.psah-orders{
+    margin: 5px 0px 5px 0px;
+    height: 50px;
+    width: 100%;
+    border: 1px solid rgb(212, 210, 210);
+    cursor: pointer;
+}
+.psah-logout{
+    margin: 5px 0px 5px 0px;
+    border: 1px solid rgb(195, 193, 193);
+    height: 50px;
+    border-radius: 0px 0px 10px 10px;
+    width: 100%;
+    cursor: pointer;
+    
+}
+/* .psah-orders:hover,.psah-logout:hover{
+    background-color: rgb(222, 252, 222);
+    cursor: pointer;
+    color: rgb(99, 97, 97);
+    border: 1px solid green;
+} */
+.psahp-heading,.psaho-heading,.psahl-heading{
+    margin: 10px 0px 0px 60px;
+}
+
+.psahl-heading{
+    color: rgb(234, 14, 14);
+    
+}
+.psahp-icon,.psaho-icon,.psahl-icon{
+    font-size: 18px;
+    position: absolute;
+    margin: 12px 15px 0px 25px;
+}
+.psahl-icon{
+    color: red;
+    font-weight: bold;
+    
+}
+.profile-section-middlebar{
+    height: 550px;
+    width: 930px;
+    border: 1px solid rgb(153, 151, 151);
+    border-radius: 5px;
+    margin: 100px 0px 0px 20px;
+}
+.psm-myprofile{
+    font-size: 28px;
+    margin: 20px 0px 0px 40px;
+    color: rgb(63, 62, 62);
+}
+.psm-msg{
+    font-size: 15px;
+    margin: 5px 0px 20px 40px;
+    color: rgb(180, 177, 177);
+
+}
+.psm-one-box{
+    height: 60px;
+    margin: 0px 0px 0px 40px;
+    width: 800px;
+    display: flex;
+    border-top: 1px solid rgb(183, 180, 180);
+}
+.psm-one-box.last{
+    border-bottom: 1px solid rgb(201, 198, 198);
+}
+.psmob-icon{
+    margin: 12px 0px 0px 20px;
+    font-size: 24px;
+    border-radius: 50%;
+    color: green;
+    height: 20px;
+    width: 20px;
+    
+    padding: 7px;
+    background-color: rgb(217, 250, 217);
+}
+.psmob-namehead-box{
+    height: 60px;
+    width: 200px;
+    margin-left:20px ;
+}
+.psmob-namehead{
+    color: rgb(87, 86, 86);
+    margin:15px 0px 0px 10px;
+    font-size: 18px;
+}
+.psmob-fullname-box{
+    height: 60px;
+    width: 300px;
+    
+    margin: 0px 0px 0px 120px;
+}
+.psmob-fullname{
+    color: rgb(93, 92, 92);
+    margin: 15px 0px 0px 10px;
+    font-size: 18px;
+}
+.psmob-fullname.last{
+    margin-top: 0px;
+}
+/*for ordersSection component*/
+.orders-entire-section{
+    width: 100%;
+    height:81%;
+    margin: 0px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    
+}
+.oes-box-section{
+    height: 90px;
+    margin: 10px 0px 0px 40px;
+    width: 850px;
+    border-radius: 10px;
+    border: 1px solid rgb(157, 156, 156);
+    display: flex;
+}
+.oes-icon-set{
+    text-align: center;
+    width: 10%;
+    height: 90px;
+    margin: 0px;
+}
+.oes-icon{
+    font-size: 25px;
+    width: 20px;
+    height: 20px;
+    padding: 10px;
+    border-radius: 50%;
+    margin: 25px 0px 0px 0px;
+    background-color: rgb(199, 246, 199);
+    border:none;
+}
+.oes-box-one,.oes-box-three,.oes-box-four{
+    width: 13%;
+    height: 90px;
+    
+}
+.oes-box-one-orderhead,.oes-box-two-datehead,.oes-box-three-amounthead,.oes-box-four-statushead,.oes-box-five-lasthead{
+    font-size: 18px;
+    color: rgb(99, 97, 97);
+    margin: 18px 0px 0px 15px;
+}
+.oes-box-one-orderid{
+    font-size: 17px;
+    margin: 5px 0px 0px 15px;
+    font-weight: bold;
+}
+.oes-box-two-date,.oes-box-three-amount,.oes-box-four-status{
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(109, 108, 108);
+    margin: 8px 0px 0px 15px;
+}
+.oes-box-four-status{
+    text-align: center;
+    margin: 5px 0px 0px 10px;
+    height: 25px;
+    width: 80px;
+    border-radius: 20px;
+    background-color: rgb(210, 254, 210);
+}
+.oes-box-five-last{
+    margin: 5px 0px 0px 20px;
+    font-size: 13px;
+    border-radius: 5px;
+    width: 80px;
+    height: 25px;
+    background-color: rgb(13, 120, 13);
+    border: none;
+    color: white;
+}
+.oes-box-two{
+    width: 25%;
+    height: 90px;
+    
+}
+.oes-box-five{
+    width: 15%;
+    height: 90px;
+    
+}
+.psm-editbtn{
+    border-radius: 5px;
+    width: 80px;
+    height: 30px;
+    font-size: 15px;
+    border: none;
+    background-color: rgb(189, 189, 189);
+    color:white;
+    margin: 20px 0px 0px 40px;
+    cursor: pointer;
+}
+/*css for profile section update lable*/
+.profile-section-update-label{
+    
+    height: 300px;
+    width: 300px;
+    position: absolute;
+    background-color: white;
+    top: 30%;
+    right: 30%;
+    border: 1px solid green;
+    border-radius: 10px;
+    background-color: rgb(239, 247, 239);
+    box-shadow: 0.5px 0.5px 5px 1px rgb(187, 251, 187);
+}
+.profile-section-update-display{
+    display: none;
+}
+.psul-name,.psul-dob,.psul-gender{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0px 0px 20px;
+    color: rgb(161, 160, 160);
+}
+.psul-nameinput{
+    width: 250px;
+    height: 25px;
+    font-size: 18px;
+    margin: 5px 0px 0px 20px;
+
+}
+.psul-dobinput{
+     width: 252px;
+    height: 25px;
+    font-size: 18px;
+    margin: 5px 0px 0px 20px;
+
+}
+.psul-genderselect{
+     width: 260px;
+    height: 30px;
+    font-size: 18px;
+    margin: 5px 0px 0px 20px;
+}
+.psul-cancel{
+    width: 80px;
+    height: 30px;
+    background-color: rgb(189, 190, 189);
+    color: rgb(120, 29, 29);
+    margin: 20px 0px 0px 110px;
+    border: none;
+     border-radius: 5px;
+     cursor: pointer;
+}
+.psul-update{
+    width: 80px;
+    height: 30px;
+    background-color: rgb(27, 116, 27);
+    color: white;
+    margin: 20px 0px 0px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

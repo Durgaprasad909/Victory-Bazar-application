@@ -1,0 +1,205 @@
+body{
+    background-color: #f5f8f4;
+}
+.categories{
+    display: flex;
+    
+}
+.categories-side-bar{
+    position: fixed;
+    margin-left: 10px;
+    
+    border-radius: 10px 0px 0px 10px;
+    width: 250px;
+    border: 1px solid rgb(249, 244, 244);
+    box-shadow: 1px 1px 5px rgb(171, 170, 170);
+    height: 550px;
+    margin-top: 100px;
+    background-color: white;
+}
+.categories-side-bar-heading{
+    font-size: 20px;
+    margin: 10px 0px 0px 20px;
+    color: rgb(14, 126, 14);
+
+}
+.categories-side-bar-lis{
+    margin-top: 20px;
+
+}
+.categories-side-bar-item{
+    height: 30px;
+    width: 70%;
+    border:1px solid rgb(218, 213, 213);
+    border-radius: 5px;
+    margin: 10px 0px 0px 10px;
+    padding: 10px 0px 0px 50px;
+    color: rgb(72, 72, 72);
+    cursor: pointer;
+}
+.categories-side-bar-item-active{
+    background-color: rgb(224, 242, 224);
+    color: rgb(4, 101, 4);
+    border-left: 5px solid rgb(17, 94, 17);
+    width: 69%;
+    height: 30px;  
+    
+   
+    border-radius: 5px;
+    margin: 10px 0px 0px 10px;
+    padding: 10px 0px 0px 50px;
+    
+    cursor: pointer;
+}
+.categories-side-bar-icon{
+    color:black;
+    margin: 0px;
+    font-size: 20px;
+    position: absolute;
+    left: 8%;
+}
+
+/*for middle bar*/
+.categories-middle-bar{
+    
+    background-color: white;
+    width: 1000px;
+    height: 550px;
+   overflow-y: auto;   
+    overflow-x: hidden;
+    border-radius: 0px 10px 10px 0px;
+    box-shadow: 1px 1px 5px rgb(113, 111, 111);
+    margin:100px 0px 15px 271px;
+    
+
+}
+.Categories-middle-bar-oneline{
+    display: flex;
+    
+    height: 70px;
+    width: 1010px;
+    
+    background-color: white;
+}
+.categories-middle-bar-headingbox{
+    height: 40px;
+    width: 400px;
+    margin: 2% 0% 0% 2%;
+   
+}
+.categories-middle-bar-heading{
+    font-size: 25px;
+    margin: 0px;
+    color: rgb(47, 118, 63);
+}
+.categories-middle-bar-inputbox{
+    
+    height: 30px;
+    width: 250px;
+    
+    border: 1.4px solid rgb(17, 202, 48);
+    border-radius: 5px;
+    margin: 2% 0% 0% 30%;
+    display: flex;
+}
+.categories-middle-bar-input{
+    padding: 5px;
+    width: 80%;
+    font-size: 12px;
+    border: none;
+    margin-left: 5px;
+}
+.categories-middle-bar-input:focus{
+    outline: none;
+    border: none;
+}
+.categories-middle-box-searchicon{
+    color: rgb(90, 89, 89);
+    font-size: 18px;
+    margin: 5px 0px 0px 7px;
+}
+.categories-middle-bar-list{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 10px 0px 0px 20px;
+}
+.categories-middle-bar-item{
+    height: 270px;
+    width:220px;
+    margin: 10px 0px 10px 0px;
+    border: 1px solid rgb(179, 175, 175);
+    box-shadow: 1px 1px 5px #9d9c9c;
+    border: none;
+    border-radius:10px ;
+
+}
+.cmbi-imagesection{
+    margin: 3% 4%;
+    border-radius: 5px;
+    height: 160px;
+    width: 92%;
+    text-align: center;
+    background-color: rgb(220, 227, 220);
+    
+}
+.cmbi-image{
+    height: 90%;
+    border-radius: 0px;
+    width: auto;
+    background-color: rgb(220, 227, 220);
+    
+}
+.cmbi-middle-half{
+    height: 50px;
+    width: 100%;
+    
+}
+.cmbim-title{
+    font-size: 15px;
+    margin: 5px 0px 0px 20px;
+    font-weight: bold;
+}
+.cmbim-quan{
+    font-size: 15px;
+    margin: 5px 0px 0px 20px;
+
+}
+.cmbi-lower-half{
+    display: flex;
+    height: 50px;
+    
+    width: 100%;
+    margin: 0px;
+    
+    
+}
+.cmbil-figure{
+    font-size: 20px;
+    margin: 10px 0px 0px 0px;
+    display: flex;
+    font-weight: bold;
+    height: 20px;
+    width: 70px;
+}
+.cmbil-rupee-icon{
+    
+    margin: 3px 0px 0px 20px;
+    
+
+}
+.cmbil-btn{
+    
+    height: 30px;
+    width: 60px;
+    
+    margin: 4% 4% 0% 37%;
+    background-color: rgb(57, 129, 68);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.cmbil-btn.added{
+    background-color: rgb(212, 173, 33);
+}

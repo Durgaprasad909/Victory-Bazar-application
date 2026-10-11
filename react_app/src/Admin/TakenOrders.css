@@ -1,0 +1,285 @@
+.taken-orders {
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* ========================= */
+/* Heading */
+/* ========================= */
+
+.orders-title {
+    margin-bottom: 25px;
+}
+
+.orders-title h2 {
+    margin: 0;
+
+    font-size: 26px;
+    font-weight: 600;
+
+    color: #222;
+}
+
+.orders-title p {
+    margin: 6px 0 0;
+
+    font-size: 14px;
+
+    color: #777;
+}
+
+
+/* ========================= */
+/* Table Card */
+/* ========================= */
+
+.orders-card {
+    width: 100%;
+
+    background: #ffffff;
+
+    border-radius: 12px;
+
+    overflow-x: auto;
+
+    box-shadow:
+        0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ========================= */
+/* Table */
+/* ========================= */
+
+.orders-table {
+    width: 100%;
+
+    min-width: 900px;
+
+    border-collapse: collapse;
+}
+
+
+/* ========================= */
+/* Table Header */
+/* ========================= */
+
+.orders-table thead {
+    background: #f8f9fa;
+}
+
+.orders-table th {
+    padding: 16px 18px;
+
+    text-align: left;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #555;
+
+    border-bottom: 1px solid #e5e5e5;
+}
+
+
+/* ========================= */
+/* Table Body */
+/* ========================= */
+
+.orders-table td {
+    padding: 17px 18px;
+
+    font-size: 14px;
+
+    color: #444;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+.orders-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* Row Hover */
+
+.orders-table tbody tr:hover {
+    background: #fafafa;
+}
+
+
+/* ========================= */
+/* Order ID */
+/* ========================= */
+
+.order-id {
+    font-weight: 600;
+
+    color: #222 !important;
+}
+
+
+/* ========================= */
+/* Amount */
+/* ========================= */
+
+.amount {
+    font-weight: 600;
+
+    color: #222 !important;
+}
+
+
+/* ========================= */
+/* STATUS SELECT */
+/* ========================= */
+
+.status-select {
+
+    width: 125px;
+
+    padding: 8px 10px;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    outline: none;
+
+    transition: all 0.2s ease;
+
+    appearance: auto;
+}
+
+
+/* ========================= */
+/* ACCEPTED */
+/* ========================= */
+
+.status-select.accepted {
+
+    background-color: #fff1c7;
+
+    border: 1px solid #f0c36d;
+
+    color: #8a5a00;
+}
+
+
+/* ========================= */
+/* SELECTED */
+/* ========================= */
+
+.status-select.selected {
+
+    background-color: #eee3ff;
+
+    border: 1px solid #b99be8;
+
+    color: #6336a3;
+}
+
+
+/* ========================= */
+/* SHIPPED */
+/* ========================= */
+
+.status-select.shipped {
+
+    background-color: #dceeff;
+
+    border: 1px solid #8fc5ed;
+
+    color: #1769aa;
+}
+
+
+/* ========================= */
+/* DELIVERED */
+/* ========================= */
+
+.status-select.delivered {
+
+    background-color: #d9f5e5;
+
+    border: 1px solid #82c99b;
+
+    color: #18733b;
+}
+
+
+/* ========================= */
+/* SELECT FOCUS */
+/* ========================= */
+
+.status-select:focus {
+
+    box-shadow:
+        0 0 0 2px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ========================= */
+/* DOWNLOAD BUTTON */
+/* ========================= */
+
+.download-button {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 8px 14px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #222;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+
+.download-button:hover {
+
+    background: #444;
+
+}
+
+
+.download-button:active {
+
+    transform: scale(0.97);
+
+}
+/* ========================= */
+/* UPI ID */
+/* ========================= */
+
+.upi-id {
+    margin-top: 4px;
+
+    font-size: 11px;
+
+    color: #777;
+
+    font-weight: 500;
+}

@@ -1,0 +1,453 @@
+body{
+    background-color: white;
+    overflow: hidden;
+    margin: 0px;
+    padding: 0px;
+}
+.checkout-entire-section{
+    width:100%;
+    height: 565px;
+    margin: 95px 0px 0px 20px;
+    display: flex;
+    
+    
+}
+
+.left-entire-section{
+   margin: 0% 0% 0% 0%;
+   background-color: white;
+   width: 65%;
+  
+   border-radius: 10px;
+
+}
+.checkout-heading{
+    font-size: 25px;
+    color: green;
+    margin: 10px 0px 0px 20px;
+    
+}
+
+.checkout-direction-path{
+    margin: 50px 0px 0px 15px;
+    position: absolute;
+    top: 10%;
+    width: 730px;
+    height: 50px;
+    display: flex;
+    padding-left:50px ;
+    border-radius: 10px;
+}
+.direction-boxone,.direction-boxtwo,.direction-boxthree{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    font-size: 20px;
+    margin-left: 20px;
+    background-color: rgb(47, 109, 47);
+    color: white;
+
+}
+
+.direction-boxtwo{
+    background-color: rgb(238, 232, 232);
+}
+.direction-boxtwo-active,.direction-boxthree-active{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    font-size: 20px;
+    margin-left: 20px;
+    background-color: rgb(47, 109, 47);
+    color: white;
+}
+.direction-boxthree{
+    background-color: rgb(220, 219, 219);
+}
+.direction-name-one,.direction-name-two,.direction-name-three{
+    font-size: 15px;
+    margin-left: 5px;
+
+}
+.direction-name-one{
+    font-weight: bold;
+    margin-left: 5px;
+}
+.direction-name-three-active{
+    font-weight: bold;
+    margin-left:5px ;
+}
+.direction-line{
+    margin-left: 10px;
+    margin-top:25px;
+    width: 120px;
+    height: 1px;
+    border-top: 1px solid rgb(197, 202, 197);
+}
+.checkout-address-section{
+    height: 430px;
+    width: 780px;
+
+    border: 1px solid rgb(216, 214, 214);
+    border-radius: 10px;
+    margin: 105px 0px 0px 15px;  
+}
+.right-entire-section{
+    width: 380px;
+    margin: 0px 0px 20px 10px;
+    height: 560px;
+    border-radius: 10px;
+
+}
+.checkout-address-heading{
+    font-size: 25px;
+    padding-top: 4px;
+    padding-left: 10px;
+   
+    margin: 10px 0px 0px 40px;
+    color: rgb(105, 105, 105);
+    
+}
+.checkout-address-heading-icon{
+    position: absolute;
+    top: 33%;
+    font-size: 28px;
+    left: 4%;
+    color: green;
+}
+.checkout-address-village{
+    font-size: 18px;
+    margin: 30px 0px 0px 20px;
+}
+.checkout-address-village-input{
+    width: 305px;
+    height: 38px;
+    margin:12px 0px 0px 20px;
+    padding-left: 10px;
+    border-color: rgb(217, 212, 212);
+    border-radius: 5px;
+}
+.checkout-address-street{
+    font-size: 18px;
+    position: absolute;
+    right: 50%;
+    top: 39%;
+}
+.checkout-address-street-input{
+     width: 305px;
+    height: 38px;
+    position: absolute;
+     padding-left: 10px;
+    right: 40%;
+    top: 47%;
+    border-color: rgb(217, 212, 212);
+    border-radius: 5px;
+}
+.checkout-address-houseno{
+    font-size: 18px;
+    margin: 30px 0px 0px 20px;
+}
+.checkout-address-houseno-input{
+    width: 290px;
+    height: 33px;
+    margin:10px 0px 0px 20px;
+     padding-left: 10px;
+     /* border-color: rgb(217, 212, 212);
+    border-radius: 5px; */
+}
+.checkout-address-landmark{
+    font-size: 18px;
+    position: absolute;
+    right: 51%;
+    top: 54%;
+}
+.checkout-address-landmark-input{
+    width: 290px;
+     padding-left: 10px;
+    height: 33px;
+    position: absolute;
+    right: 39%;
+    top: 62%;
+    margin-right: 12px;
+    /* border-color: rgb(217, 212, 212);
+    border-radius: 5px; */
+}
+.checkout-address-phonenum{
+    font-size: 18px;
+    margin: 30px 0px 0px 20px;
+}
+.checkout-address-phonenum-input{
+     width: 290px;
+    height: 30px;
+    margin:10px 0px 0px 20px;
+    padding-left: 10px;
+    
+}
+.checkout-address-btn{
+    cursor: pointer;
+    width: 150px;
+    height: 35px;
+    position: absolute;
+    right: 40%;
+    top: 77%;
+    background-color: rgb(33, 140, 9);
+    color: white;
+    border: none;
+    border-radius: 5px;
+
+}
+/* .payment-entire-section{
+    display: flex;
+    margin: 100px 0px 0px 30px;
+}
+.payment-section{
+    height: 430px;
+    width: 780px;
+    box-shadow: 1px 1px 3px rgb(163, 161, 161);
+    margin: 105px 0px 0px 15px;  
+} */
+.address-star{
+    color: red;
+    font-size: 18px;
+    margin: 2px;
+    padding: 0px;
+}
+.payment-section{
+    height: fit-content;
+    width: 780px;
+    border: 1px solid rgb(185, 182, 182);
+    border-radius: 10px;
+    margin: 105px 35px 0px 20px;  
+}
+.payment-entire-section{
+    display: flex;
+    margin: 100px 0px 0px 15px;
+    padding: 0px;
+}
+.direction-name-two-active{
+    font-weight: bold;
+    margin-left: 5px;
+}
+.direction-boxtwo-active{
+    background-color: green;
+}
+
+/*payment css */
+.payment-choose-heading{
+    font-size: 18px;
+    margin: 10px 0px 0px 10px;
+}
+.payment-cash-on-delivery{
+   width: 90%;
+   height: 50px;
+   margin: 20px 0px 0px 30px;
+   border: 1px solid rgb(220, 218, 218);
+   display: flex;
+   cursor: pointer;
+   
+   border-radius: 5px;
+}
+.payment-cash-on-delivery.active{
+    background-color: rgb(243, 247, 242);
+    border: 1px solid green;
+}
+.payment-cod-image{
+    height: 48px;
+    margin: 0px;
+    margin-left: 20px;
+}
+.payment-inner-text{
+    height: 50px;
+    
+    width: 400px;
+    margin-left: 20px;
+}
+.pit-cod{
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0px;
+    margin-top: 3px;
+}
+.pit-msg{
+    font-size: 13px;
+    margin: 0px;
+}
+.payment-phonepay{
+    width: 90%;
+    height: fit-content;
+    margin: 20px 0px 0px 30px;
+    border: 1px solid rgb(220, 218, 218);
+    border-radius: 5px;
+    cursor: pointer;
+}
+.payment-phonepay.active{
+    background-color: rgb(243, 247, 242);
+    border: 1px solid green;
+}
+.payment-checkbox{
+    background-color: green;
+    width: 15px;
+    border-radius: 50%;
+    height: 15px;
+    margin-left: 20px;
+    margin-top: 18px;
+}
+input[type="checkbox"]{
+    accent-color: green;
+}
+.payment-one-line{
+    display: flex;
+    /* border-bottom: 1px solid rgb(192, 189, 189); */
+    padding-bottom: 0px;
+}
+.payment-full-lader{
+    height: 180px;
+    width: 100%;  
+    transition: max-height .4s ease, opacity .4s ease;
+    opacity: 1;
+}
+.payment-full-lader-active{
+    display: none;
+}
+.pfl-entire-section{
+    display: flex;
+    border-top:1px solid rgb(179, 178, 178) ;
+}
+.pfl-image{
+    width: 150px;
+    height: 150px;
+    margin: 15px 0px 0px 130px;
+    border: 1px solid rgb(196, 194, 194);
+    background-color: white;
+    border-radius: 5px;
+}
+.pfl-content{
+    width: 300px;
+    height: 150px;
+    border: 1px solid green;
+    margin-top: 15px;
+    margin-left: 10px;
+    background-color: white;
+    border-radius: 5px;
+}
+.pfl-content-scan{
+    margin-top: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+.pfl-content-amount{
+    font-size: 15px;
+    margin: 0px;
+    text-align: center;
+}
+.pfl-content-inputhead{
+    text-align: center;
+    font-size: 15px;
+    margin: 0px;
+    margin-top: 10px;
+
+}
+.pfl-content-input{
+    width: 200px;
+    height: 20px;
+    margin-left: 15%;
+    margin-top: 10px;
+    padding-left: 5px;
+
+}
+.payment-labels{
+    height: 30px;
+    width: 88%;
+    margin: 10px 0px 5px 30px;
+
+   border-radius: 5px;
+   display: flex;
+   padding: 0px 0px 0px 20px;
+}
+.payment-labels-secure,.payment-labels-trust,.payment-labels-returns{
+    font-size: 15px;
+    margin-bottom: 0px;
+    margin:10px 0px 0px 3px;
+    color: rgb(155, 154, 154);
+}
+.pls-icon{
+    font-size: 18px;
+    margin: 10px 0px 5px 40px;
+    color: rgb(9, 162, 9);
+}
+.plt-icon{
+    font-size: 18px;
+    margin: 10px 0px 5px 70px;
+     color: green;
+}
+.plr-icon{
+     font-size: 18px;
+    margin: 10px 0px 5px 90px;
+     color: green;
+}
+.payment-next-btn{
+    height: 30px;
+    width: 70px;
+    float: right;
+    margin: 10px 45px 10px 0px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    background-color: green;
+}
+.payment-next-btn.blur{
+    background-color: rgb(232, 243, 232);
+    color: black;
+}
+/*css for payment successfully*/
+.success-icon{
+    width:180px;
+    height: auto;
+    text-align: center;
+    margin: 2% 0% 0% 38%;
+    
+}
+
+/* @keyframes zoomEffect{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.15);
+    }
+    100%{
+        transform: scale(1);
+    }
+} */
+.order-heading{
+    text-align: center;
+    font-weight: bold;
+    color: green;
+}
+.order-done{
+    width: 120px;
+    height: 30px;
+    border: none;
+    font-size: 18px;
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    margin-left: 42%;
+    margin-bottom: 30px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.order-id{
+    text-align: center;
+    color: rgb(84, 83, 83);
+    margin: 0px;
+    font-size: 15px;
+}

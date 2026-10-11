@@ -1,0 +1,519 @@
+.header-section{
+    height: 88px;
+    border-bottom: 1px solid rgb(220, 215, 215);
+    display: flex;
+    box-sizing: border-box;
+    box-shadow: 1px 1px 5px rgb(239, 236, 236);
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    margin-top: 0px;
+    top: 0px;
+    
+    
+}
+.home-section{
+    background-color: white;
+    height: 660px;
+}
+
+.header-section img{
+    height: 80px;
+    margin: 0px;
+}
+.header-section-input-section{
+    width: 310px;
+    height: 33px;
+    box-shadow: 1px 1px 5px rgb(230, 240, 230);
+    border: 1px solid rgb(9, 125, 40);
+    display: flex;
+    margin: 2% 0% 0% 18%;
+    border-radius: 10px;
+}
+.header-input{
+    font-size: 15px;
+    height: 28px;
+    margin-left: 7px;
+    margin-top: 2px;
+    width: 87%;
+    border: none;
+    border-right:none ;
+}
+.header-input:focus{
+   outline: none;
+   border: none;
+}
+.header-section-icon{
+    width: 12%;
+    border-radius: 0px 10px 10px 0px;
+    height: 28px;
+    background-color: rgb(38, 124, 55);
+
+    border: none;
+    align-items: center;
+    text-align: center;
+    padding-top: 5px;
+    
+}
+.header-searchicon{
+    /* background-color:  rgb(24, 128, 24); */
+    margin-top: 10%;
+    color: white;
+    font-size: 14px;
+    
+    border-left:none ;
+    
+}
+.header-cart{
+    position: absolute;
+    font-size: 35px;
+    right: 11%;
+    top: 2%;
+    margin-top: 20px;
+    color: rgb(64, 65, 65);
+    cursor: pointer;
+    
+}
+/* .cart{
+    padding: 30px 0px 0px 5px;
+    font-weight: bold;
+    color: rgb(32, 33, 34);
+} */
+.cart-count{
+    padding: 0px 0px 4px 0px;
+    margin: 0%;
+    position: absolute;
+    right: 11%;
+    top: 18px;  
+    height: 17px;
+    width: 20px;
+    border-radius: 50%;
+    text-align: center;
+    background-color: rgb(214, 55, 27);
+    color: white;
+    cursor: pointer;
+
+}
+.header-btn{
+    position: absolute;
+    right: 2%;
+    margin-top: 22px;
+    background-color: white;
+    padding-left:5px ;
+    width: 70px;
+    height: 30px;
+    font-size: 15px;
+    border-radius: 5px;
+    background-color: rgb(243, 251, 243);
+    border: 1px solid rgb(37, 211, 37);
+    box-shadow: 1px 1px 2px rgb(227, 243, 227);
+    padding: 3px 0px 0px 10px;
+    color: rgb(40, 119, 40);
+    cursor: pointer;
+    /* border-color: rgb(173, 165, 165); */
+}
+.profile-icon{
+    margin: 5px 0px 0px 0px;
+    padding-right: 3px;
+}
+.header-profile{
+    height: 190px;
+    width: 150px;
+    position: absolute;
+    top: 20px;
+    border-radius: 10px 0px 10px 10px;
+    right: 2%;
+    border: none;
+    box-shadow: 1px 1px 3px black;
+    background-color: white;
+}
+.header-profile-active{
+    display: none;
+}
+.header-profile-remove{
+   
+    margin: 0px;
+    height: 22%;
+    width: 100%;
+    
+    text-align: right;
+    font-size: 21px;
+}
+.hpr-icon{
+    cursor: pointer;
+    position: absolute;
+    right: 10%;
+    top: 5%;
+}
+.header-profile-profile{
+    margin: 0px;
+    font-size: 18px;
+    height: 25%;
+    width: 100%;
+    border-top: 1px solid rgb(194, 193, 193);
+}
+.header-profile-your-orders{
+    margin: 0px;
+    height: 25%;
+    width: 100%;
+    border-top: 1px solid rgb(205, 205, 205);
+    
+}
+.header-profile-logout{
+    margin: 0px;
+    border-top: 1px solid rgb(195, 193, 193);
+    height: 27%;
+    border-radius: 0px 0px 10px 10px;
+    width: 100%;
+}
+.header-profile-profile:hover,.header-profile-your-orders:hover,.header-profile-logout:hover{
+    background-color: rgb(234, 245, 234);
+    cursor: pointer;
+}
+.hpp-heading,.hpo-heading,.hpl-heading{
+    margin: 10px 0px 0px 40px;
+}
+
+.hpp-icon,.hpo-icon,.hpl-icon{
+    font-size: 18px;
+    position: absolute;
+    margin: 12px 15px 0px 15px;
+}
+/* .slideimage{
+    height: 400px;
+} */
+/* .home-section{
+    margin-top: 12%;
+ } */
+.slimage{
+
+    height: 350px;
+    width: 1255px;
+    margin-left: 10px;
+    margin-top: 8%;
+    border: 1px solid rgb(180, 209, 180);
+    box-shadow: 1px 1px 5px rgb(185, 183, 183);
+    border-radius: 10px;
+}
+.shop-by-category{
+    display: flex;
+    margin-left: 10px;
+}
+.sbc-heading{
+    color: rgb(14, 89, 14);
+    font-size: 18px;
+    margin: 10px 0px 0px 15px;
+    font-family: "Montserrat", sans-serif;
+}
+.sbc-box{
+    margin:20px 0px 0px 20px;
+    height: 130px;
+    width: 150px;
+    
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 1px 1px 5px rgb(154, 153, 153);
+}
+.sbc-box-image{
+    background-color: white;
+    height:90px;
+    width: 100px;
+    margin: auto;
+    margin-top: 5px;
+    text-align: center;
+}
+.box-image{
+    height: 100%;
+    width: auto;
+    margin: 0px;
+    text-align: center;
+    display: flex;
+    
+    
+}
+.box-heading{
+    font-size: 12px;
+    font-weight: bold;
+    margin: 10px 0px 0px 0px;
+    padding: 0px;
+    text-align: center;
+    color: rgb(65, 83, 65);
+}
+body{
+    background-color: white;
+}
+/*this section is for opening the cart and display the cart*/
+.cart-section {
+    position: fixed;      /* Better than absolute for sidebars */
+    top: 10px;
+    right: 10px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 350px;
+    height: 650px;
+    background: white;
+    /* border: 1px solid rgb(147, 143, 143); */
+    box-shadow: 1px 1px 5px rgb(112, 107, 107);
+    border-radius: 10px 0 0 10px;
+    
+
+    
+}
+.cart-section-close {
+    display: none;
+}
+.cs-oneline{
+    display: flex;
+    overflow:visible;
+    position: fixed;
+    
+    z-index: 9999;
+    height: 65px;
+    width: 350px;
+    background-color: white;
+    border-bottom:1px solid rgb(218, 213, 213) ;
+    border-radius: 10px 0px 0px 0px;
+}
+.cs-cart{
+    margin: 20px 0px 0px 20px;
+    font-size: 25px;
+    color: rgb(39, 118, 39);
+
+   
+    
+}
+.cs-mycart{
+    position: sticky;
+    color: black;
+    font-weight: bold;
+    margin: 10px;
+    font-size: 18px;
+    margin: 20px 0px 0px 5px;
+}
+.cs-close{
+    font-size: 25px;
+    color: gray;
+    position: absolute;
+    right: 4%;
+    margin: 0px;
+    top: 17px;
+    cursor: pointer;
+}
+.listitems{
+    width: 100%;
+    height:100%;
+    
+    
+    margin: 75px 0px 0px 0px;
+    
+}
+.cs-listitems{
+    height: 100px;
+    width: 320px;
+    margin: 10px 0px 0px 8px;
+    display: flex;
+    background-color: white;
+    border: 1px solid rgb(212, 204, 204);
+}
+.csl-image-section{
+    width: 120px;
+    height:100px;
+    margin: 0px;
+   
+}
+.csl-image-halfsection{
+    width: 120px;
+    height: 90px;
+    
+    text-align:center;
+    margin: auto;
+    margin-top: 5px;
+}
+.csl-image{
+    height: 100%;
+    margin: auto;
+    border-radius: 0px;
+    /* height:80px;
+    border-radius: 0px;
+    margin: auto;
+    width: auto; */
+    
+}
+
+.csl-pname{
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    left: 36%;
+    color: rgb(52, 50, 50);
+}
+.csl-delete{
+    margin: 14px 0px 0px auto;
+    cursor: pointer;
+    font-size: 18px;
+    position: absolute;
+    right: 6%;
+}
+.csl-pquantity{
+    position: absolute;
+    font-size: 12px;
+    left: 36%;
+    color: rgb(137, 131, 131);
+    font-weight: bold;
+    margin: 40px 0px 0px auto;
+}
+.csl-mrp{
+    position: absolute;
+    font-size: 15px;
+    font-weight: bold;
+    left: 36%;
+    margin: 60px 0px 0px auto;
+}
+.csl-increment{
+    height: 33px;
+    width: 90px;
+    position: absolute;
+    right: 15%;
+    display: flex;
+    margin: 57px 0px 0% auto;
+    border: 1px solid rgb(183, 180, 180);
+    border-radius: 5px;
+}
+.csl-plus{
+    cursor: pointer;
+    font-size: 20px;
+    text-align: center;
+    width: 100%;
+    margin: 0px;
+    height: 100%;
+    border-right:1px solid rgb(161, 155, 155);
+}
+.csl-count{
+    padding-top:2px ;
+    vertical-align:middle;
+    font-size: 20px;
+    margin: 0px;
+    text-align: center;
+    width: 100%;
+    color: rgb(72, 70, 70);
+    height: 92%;
+    border-right: 1px solid rgb(160, 156, 156);
+}
+.csl-minus{
+    cursor: pointer;
+    padding-top: 0px;
+    font-size: 23px;
+    text-align: center;
+    margin: 0px;
+    height: 100%;
+    width: 100%;
+}
+.csl-rupee{
+    margin-top: 7px;
+    font-size: 12px;
+}
+.cs-empty-section{
+    height: 235px;
+    bottom: 0px;
+    width: 100%;
+    margin: 0px;
+    
+}
+.cs-charges{
+    height:29%;
+    border-bottom: 1px solid rgb(225, 220, 220);
+    width: 350px;
+     background-color: rgb(246, 250, 246);
+    /* box-shadow: 1px 1px 5px rgb(227, 222, 222); */
+    /* border-top:1px solid rgb(185, 178, 178) ; */
+    margin: 0px 0px 0px 0px;
+    
+    
+
+}
+.cs-subtotal{
+    font-size: 15px;
+    margin: 10px 0px 0px 20px;
+}
+.cs-subtotal-price{
+    position: absolute;
+    right: 10%;
+    top: 0%;
+    font-size: 15px;
+    font-weight: bold;
+}
+.cs-delivery{
+    font-size: 15px;
+    margin: 10px 0px 0px 20px;
+}
+.cs-delivery-price{
+    font-size: 15px;
+    position: absolute;
+    right: 10%;
+    top: 10%;
+    font-weight: bold;
+}
+
+
+
+
+.cs-checkout{
+    background-color: rgb(246, 250, 246);
+    margin: 10px 0px 0px 0px;
+    width: 350px;
+    height: 25%;
+    
+    
+}
+.cs-total{
+    
+    font-size: 18px;
+    margin: 10px 0px 0px 20px;
+}
+.cs-total-rupee-sign{
+    margin: 0px 0px 0px 0px;
+    position: absolute;
+    /* bottom: 10px; */
+    right: 100%;
+    top: 18%;
+}
+.cs-figure{
+    font-size: 20px;
+    position: absolute;
+    right: 10%;
+    top: 38%;
+    color: rgb(29, 94, 38);
+    margin: 0px;
+}
+.btn-checkout{
+    cursor: pointer;
+    width: 90%;
+    height: 35px;
+    margin: 10px 0px 0px 20px;
+    background-color: rgb(7, 140, 29);
+    font-size: 18px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.btn-free{
+    width: 90%;
+    height: 35px;
+    background-color: rgb(220, 252, 221);
+    border: none;
+    border-radius: 5px;
+    margin: 15px 0px 0px 20px;
+    font-size: 12px;
+}
+.btn-free-msg{
+    color: rgb(22, 117, 22);
+    font-size:12px ;
+}
+.cs-bottom-section{
+    background-color: rgb(246, 250, 246);
+    position: fixed;
+    margin: 0px 0px 0px 0px;
+    bottom: 3px;
+    height: 220px;    
+
+}

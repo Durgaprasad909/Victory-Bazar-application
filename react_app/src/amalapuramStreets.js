@@ -1,0 +1,27 @@
+const amalapuramStreets= [
+  "Select Delivery Location",
+  "Ashok Nagar",
+  "Srirampuram",
+  "V.M. Ranga Nagar",
+  "Rajiv Street",
+  "Ramakrishna Street",
+  "Vinayaka Veedhi",
+  "Vishnupuram",
+  "Mahipala Street",
+  "Tirugullavari Street",
+  "Garapati Street",
+  "Annabathulavari Street",
+  "Ravanam Mallayya Gari Street",
+  "Vyapara Street",
+  "Polisettivari Street",
+  "Kalvakolanu Street",
+  "Jandagalli Street",
+  "Nalla Street",
+  "Vanapallivari Street",
+  "Old Police Lane",
+  "Tamara Cheruvu Gattu Road",
+  "Municipal School Road",
+  "Nalla Reddy Naidu Lane",
+  "Ome Santhi Building Road"
+];
+export default amalapuramStreets

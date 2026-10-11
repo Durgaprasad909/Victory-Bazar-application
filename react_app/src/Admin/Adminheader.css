@@ -1,0 +1,90 @@
+.dashboard-header {
+    width: 94%;
+    height: 75px;
+
+    background-color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 40px;
+
+    border-bottom: 1px solid #e5e5e5;
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+
+/* Logo */
+
+.header-logo h2 {
+    margin: 0;
+
+    color: #16833a;
+
+    font-size: 27px;
+    font-weight: 700;
+}
+
+
+/* Navigation */
+
+.header-nav {
+    display: flex;
+    
+
+    gap: 12px;
+}
+
+
+/* Orders / Items */
+
+.header-nav-btn {
+    border: none;
+
+    background: transparent;
+
+    color: #1c3e25;
+
+    padding: 10px 20px;
+
+    font-size: 16px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.header-nav-btn:hover {
+    background-color: #eaf7ed;
+
+    color: #16833a;
+}
+
+
+/* Profile */
+
+.header-profile-btn {
+    border: 1px solid #16833a;
+
+    background-color: white;
+
+    color: #16833a;
+
+    padding: 9px 20px;
+
+    font-size: 16px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+}
+
+.header-profile-btn:hover {
+    background-color: #16833a;
+
+    color: white;
+}
